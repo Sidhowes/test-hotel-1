@@ -1,0 +1,1 @@
+ALTER TABLE public.room_availability ALTER COLUMN the_date DROP NOT NULL;
